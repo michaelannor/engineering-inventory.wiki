@@ -34,7 +34,7 @@ Welcome to the engineering-inventory wiki!
 
 2. A list of all equipment currently available is displayed
 
-## **Viewing Description of selected equipment**
+## **Viewing Description of Selected Equipment**
 <_This function is only accessible by the user_>
 
 1. From the user view, click on view all button
@@ -45,7 +45,7 @@ Welcome to the engineering-inventory wiki!
 
 4. Modal pops up with description of how to use equipment
 
-## **Viewing equipment in specific labs**
+## **Viewing Equipment in Specific Labs**
 <_This function is only accessible by the user_>
 
 1. From the user view, click on the corresponding lab tile eg. science lab, design lab, robotics lab, electronics lab
