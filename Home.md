@@ -26,3 +26,28 @@ Welcome to the engineering-inventory wiki!
 4. click on log faulty equipment into the database
 
 5.A success message is sent to indicate successful log
+
+## **Viewing All Equipment in Database**
+<_This function is only accessible by the user>
+
+1. From the user view, click on view all button
+
+2. A list of all equipment currently available is displayed
+
+## **Viewing Description of selected equipment**
+<_This function is only accessible by the user>
+
+1. From the user view, click on view all button
+
+2. A list of all equipment currently available is displayed
+
+3. Click the view description button on the same line as the equipment to be viewed
+
+4. Modal pops up with description of how to use equipment
+
+## **Viewing equipment in specific labs**
+<_This function is only accessible by the user>
+
+1. From the user view, click on the corresponding lab tile eg. science lab, design lab etc..
+
+2. A list of all equipment currently available within corresponding lab tile is displayed
