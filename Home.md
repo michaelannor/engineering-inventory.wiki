@@ -48,6 +48,6 @@ Welcome to the engineering-inventory wiki!
 ## **Viewing equipment in specific labs**
 <_This function is only accessible by the user_>
 
-1. From the user view, click on the corresponding lab tile eg. science lab, design lab etc..
+1. From the user view, click on the corresponding lab tile eg. science lab, design lab, robotics lab, electronics lab
 
 2. A list of all equipment currently available within corresponding lab tile is displayed
