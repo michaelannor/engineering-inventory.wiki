@@ -1,14 +1,11 @@
 Welcome to the engineering-inventory wiki!
+# **User Manual**
+_**Adding Purchased equipment to database**_
+_This function is only accessible by the administrator_
+1. From the Administrator view, click on add equipment title.
+2. A form is displayed containing fills for equipment name,equipment id,manufacture, supplier, lab id , purchase date and safety requirement
+3. Each fill is required to be entered before you can proceed to execute any command.
+4. Click on add to add newly purchase equipment to database
+5. A success message is sent to indicate successful addition of equipment to database
 
- _#equipment.php class reference_
-# **equipment Class**
-A class that contains that contains an add function. It connects to “adb.php” which is a class that encapsulates mysql php fuctions.
 
-Method
-add_equipment ($name, $time_purchased, $description, $price)
-Insert an equipment into the assigned table in the database and runs query on an existing database connection.  If there is no connection it creates a new connection and it returns true if query is successful, else false.
-
-
-_#addEquipment.php class reference_
-## **addEquipment Class**
-A class that includes the equipment class and checks if the function “add_equipment ($nam,$time_purchase,$description,$price)”works.  Returns successfully added if query result is true, else returns an error message. It has a form which takes user input of equipment details in order to add the equipment into the assigned table.	
