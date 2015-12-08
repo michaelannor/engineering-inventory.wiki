@@ -28,14 +28,14 @@ Welcome to the engineering-inventory wiki!
 5.A success message is sent to indicate successful log
 
 ## **Viewing All Equipment in Database**
-<_This function is only accessible by the user>
+<_This function is only accessible by the user_>
 
 1. From the user view, click on view all button
 
 2. A list of all equipment currently available is displayed
 
 ## **Viewing Description of selected equipment**
-<_This function is only accessible by the user>
+<_This function is only accessible by the user_>
 
 1. From the user view, click on view all button
 
@@ -46,7 +46,7 @@ Welcome to the engineering-inventory wiki!
 4. Modal pops up with description of how to use equipment
 
 ## **Viewing equipment in specific labs**
-<_This function is only accessible by the user>
+<_This function is only accessible by the user_>
 
 1. From the user view, click on the corresponding lab tile eg. science lab, design lab etc..
 
