@@ -56,5 +56,33 @@ Welcome to the engineering-inventory wiki!
 <_This function is only accessible by the administrator_>
 
 1. From the Administrator view, click of generate purchase report located at the top left corner of the interface beside the log faults tab
-
 2. A table is displayed containing the list of all purchase equipment
+
+## **Searching for Equipment**
+<_This function is only accessible by the user_>
+
+1. From the user search bar
+
+2. The user inputs the equipment name
+
+3. The equipment that is being searched will be displayed
+
+4. The result of the query will come out in a table form with Equipment ID and name
+
+## **Update Equipment**
+<_This function is only accessible by the user_>
+
+1. The user will first use the search page to find equipment
+
+2. The user will be able to edit the equipment information on the page
+
+3. The user will be able to save it and it will be sent to database as an updated equipment
+
+## **User checks equipment in possession**
+<_This function is only accessible by the user_>
+
+1. The user clicks on user information
+
+2. Then the checked out equipment link
+
+3. The equipment checked out will be displayed in a table form
