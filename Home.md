@@ -17,15 +17,15 @@ Welcome to the engineering-inventory wiki!
 
 <_This function is only accessible by the administrator_>
 
-1. From the Administrator view, click of Log faults
+1. From the Administrator view, click of Log faults located at the top left corner of the interface
 
 2. A form is displayed containing fills for equipment name, equipment id, lab id, description of damage, date of entry
 
-3.Each fill is required to be entered before proceeding to execute any command
+3. Each fill is required to be entered before proceeding to execute any command
 
 4. click on log faulty equipment into the database
 
-5.A success message is sent to indicate successful log
+5. A success message is sent to indicate successful log
 
 ## **Viewing All Equipment in Database**
 <_This function is only accessible by the user_>
@@ -51,3 +51,10 @@ Welcome to the engineering-inventory wiki!
 1. From the user view, click on the corresponding lab tile eg. science lab, design lab, robotics lab, electronics lab
 
 2. A list of all equipment currently available within corresponding lab tile is displayed
+
+## **Generating Purchase Report**
+<_This function is only accessible by the administrator_>
+
+1. From the Administrator view, click of generate purchase report located at the top left corner of the interface beside the log faults tab
+
+2. A table is displayed containing the list of all purchase equipment
