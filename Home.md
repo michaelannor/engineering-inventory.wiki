@@ -86,3 +86,30 @@ Welcome to the engineering-inventory wiki!
 2. Then the checked out equipment link
 
 3. The equipment checked out will be displayed in a table form
+
+## **Administrator user checks out equipment**
+<_This function is only accessible by the lab coordinator with administrator access_>
+
+1. The user clicks the checkout tile from the admin home screen.
+
+2. Then the user fills the form that loads with the equipment details, the borrower's detail and the dates borrowing and return
+
+3. The user clicks the checkout button to complete the process
+
+## **Administrator user checks back equipment in**
+<_This function is only accessible by the lab coordinator with administrator access_>
+
+1. The user clicks the checkin tile from the admin home screen.
+
+2. Then the user fills the form that loads with the equipment details to mark it as returned in the database.
+
+3. The user clicks the checkin button to complete the process.
+
+## **A user logs into the system**
+<_This function is accessible by any user_>
+
+1. The user from the login screen enters the correct username and password combination and clicks the login button.
+
+2. If the user is a lab coordinator, the user is taken to the admin view and if the user is a student or faculty it takes them to the regular view.
+
+3. If the login details are incorrect, the user is prompted to retry.
