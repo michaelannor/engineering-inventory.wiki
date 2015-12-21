@@ -1,7 +1,7 @@
 Welcome to the engineering-inventory wiki!
 # **User Manual**
 ## **Adding Purchased equipment to database**
-<_This function is only accessible by the administrator_>
+_This function is only accessible by the administrator_
 
 1. From the Administrator view, click on add equipment tile
 
@@ -15,7 +15,7 @@ Welcome to the engineering-inventory wiki!
 
 ## **Logging Faulty Equipment**
 
-<_This function is only accessible by the administrator_>
+_This function is only accessible by the administrator_
 
 1. From the Administrator view, click of Log faults located at the top left corner of the interface
 
@@ -28,14 +28,14 @@ Welcome to the engineering-inventory wiki!
 5. A success message is sent to indicate successful log
 
 ## **Viewing All Equipment in Database**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. From the user view, click on view all button
 
 2. A list of all equipment currently available is displayed
 
 ## **Viewing Description of Selected Equipment**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. From the user view, click on view all button
 
@@ -46,20 +46,20 @@ Welcome to the engineering-inventory wiki!
 4. Modal pops up with description of how to use equipment
 
 ## **Viewing Equipment in Specific Labs**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. From the user view, click on the corresponding lab tile eg. science lab, design lab, robotics lab, electronics lab
 
 2. A list of all equipment currently available within corresponding lab tile is displayed
 
 ## **Generating Purchase Report**
-<_This function is only accessible by the administrator_>
+_This function is only accessible by the administrator_
 
 1. From the Administrator view, click of generate purchase report located at the top left corner of the interface beside the log faults tab
 2. A table is displayed containing the list of all purchase equipment
 
 ## **Searching for Equipment**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. From the user search bar
 
@@ -70,7 +70,7 @@ Welcome to the engineering-inventory wiki!
 4. The result of the query will come out in a table form with Equipment ID and name
 
 ## **Update Equipment**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. The user will first use the search page to find equipment
 
@@ -79,7 +79,7 @@ Welcome to the engineering-inventory wiki!
 3. The user will be able to save it and it will be sent to database as an updated equipment
 
 ## **User checks equipment in possession**
-<_This function is only accessible by the user_>
+_This function is only accessible by the user_
 
 1. The user clicks on user information
 
@@ -88,7 +88,7 @@ Welcome to the engineering-inventory wiki!
 3. The equipment checked out will be displayed in a table form
 
 ## **Administrator user checks out equipment**
-<_This function is only accessible by the lab coordinator with administrator access_>
+_This function is only accessible by the lab coordinator with administrator access_
 
 1. The user clicks the checkout tile from the admin home screen.
 
@@ -97,7 +97,7 @@ Welcome to the engineering-inventory wiki!
 3. The user clicks the checkout button to complete the process
 
 ## **Administrator user checks back equipment in**
-<_This function is only accessible by the lab coordinator with administrator access_>
+_This function is only accessible by the lab coordinator with administrator access_
 
 1. The user clicks the checkin tile from the admin home screen.
 
@@ -106,7 +106,7 @@ Welcome to the engineering-inventory wiki!
 3. The user clicks the checkin button to complete the process.
 
 ## **A user logs into the system**
-<_This function is accessible by any user_>
+_This function is accessible by any user_
 
 1. The user from the login screen enters the correct username and password combination and clicks the login button.
 
